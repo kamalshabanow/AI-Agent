@@ -23,7 +23,7 @@ ai-agents-presentation/
 ├── data/inbox/             # 8 sample emails in Azerbaijani (JSON)
 ├── output/                 # created by the agent: emails_summary.xlsx, drafts/, calendar.json
 └── presentation/
-    ├── AI_Agentler_Teqdimat.pdf   # final slides (15 pages, 16:9)
+    ├── Shabanov_Kamal_AI_Agentler_Teqdimat_.pdf   # final slides (15 pages, 16:9)
     ├── slides/index.html          # slide source (HTML/CSS)
     ├── build_pdf.ps1              # HTML → PDF with headless Chrome/Edge
     ├── images/                    # screenshots used on the slides
